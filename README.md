@@ -2,7 +2,7 @@
 
 Kryo 5.x serializers for various libGDX-related libraries.
 
-This lets [Kryo](https://github.com/EsotericSoftware/kryo) 5.x (currently 5.6.2)
+This lets [Kryo](https://github.com/EsotericSoftware/kryo) 5.x (currently 5.7.1)
 de/serialize objects from [RegExodus](https://github.com/tommyettinger/RegExodus),
 [digital](https://github.com/tommyettinger/digital), [jdkgdxds](https://github.com/tommyettinger/jdkgdxds),
 [juniper](https://github.com/tommyettinger/juniper), [cringe](https://github.com/tommyettinger/cringe),
@@ -28,17 +28,21 @@ or if Kryo itself had a (compatible) update available but the linked library did
 
 Every sub-library is now in its own GitHub repository, except for kryo-simple-graphs, which probably won't be updated.
 
-  - [kryo-libgdx](https://github.com/tommyettinger/kryo-libgdx) is currently at version 1.14.2.2
-  - [kryo-regexodus](https://github.com/tommyettinger/kryo-regexodus) is currently version 0.1.21.2
-  - [kryo-digital](https://github.com/tommyettinger/kryo-digital) is currently version 0.10.2.2
-  - [kryo-jdkgdxds](https://github.com/tommyettinger/kryo-jdkgdxds) is currently version 2.1.5.2
-  - [kryo-juniper](https://github.com/tommyettinger/kryo-juniper) is currently version 0.10.5.2
-  - [kryo-cringe](https://github.com/tommyettinger/kryo-cringe) is currently version 0.3.1.2
+The code in this repository, `kryo-more`, is older and predates the split into different repositories.
+See the following links for the currently-updated code, or just get Maven or Gradle dependency info here.
+There is test code in each of the linked repositories if you want to see how to use any library here.
+
+  - [kryo-libgdx](https://github.com/tommyettinger/kryo-libgdx) is currently at version 1.14.2.3
+  - [kryo-regexodus](https://github.com/tommyettinger/kryo-regexodus) is currently version 0.1.22.3
+  - [kryo-digital](https://github.com/tommyettinger/kryo-digital) is currently version 0.10.3.3
+  - [kryo-jdkgdxds](https://github.com/tommyettinger/kryo-jdkgdxds) is currently version 2.1.9.3
+  - [kryo-juniper](https://github.com/tommyettinger/kryo-juniper) is currently version 0.11.0.3
+  - [kryo-cringe](https://github.com/tommyettinger/kryo-cringe) is currently version 0.3.2.3
   - kryo-simple-graphs is currently (usable at) version 3.0.0.1
     - This depends on simple-graphs v3.0.0, not the current 5.1.1, because versions since 4.0.0 don't make the edges on
       graphs serializable in any way (they use a lambda per-edge).
-  - [kryo-gdcrux](https://github.com/tommyettinger/kryo-gdcrux) is currently version 0.1.2.2
-  - [kryo-gand](https://github.com/tommyettinger/kryo-gand) is currently version 0.3.7.2
+  - [kryo-gdcrux](https://github.com/tommyettinger/kryo-gdcrux) is currently version 0.1.2.3
+  - [kryo-gand](https://github.com/tommyettinger/kryo-gand) is currently version 0.3.7.3
 
 All of these sub-libraries depend on Java 8 or higher, except for some older versions of kryo-digital and kryo-juniper.
 
@@ -47,49 +51,49 @@ Gradle dependency info:
 kryo-libgdx:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-libgdx:1.14.2.2"
+implementation "com.github.tommyettinger:kryo-libgdx:1.14.2.3"
 ```
 
 kryo-regexodus:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-regexodus:0.1.21.2"
+implementation "com.github.tommyettinger:kryo-regexodus:0.1.22.3"
 ```
 
 kryo-digital:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-digital:0.10.2.2"
+implementation "com.github.tommyettinger:kryo-digital:0.10.3.3"
 ```
 
 kryo-jdkgdxds:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.5.2"
+implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.9.3"
 ```
 
 kryo-juniper:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-juniper:0.10.5.2"
+implementation "com.github.tommyettinger:kryo-juniper:0.11.0.3"
 ```
 
 kryo-cringe:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-cringe:0.3.1.2"
+implementation "com.github.tommyettinger:kryo-cringe:0.3.2.3"
 ```
 
 kryo-gdcrux:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-gdcrux:0.1.2.2"
+implementation "com.github.tommyettinger:kryo-gdcrux:0.1.2.3"
 ```
 
 kryo-gand:
 
 ```gradle
-implementation "com.github.tommyettinger:kryo-gand:0.3.7.2"
+implementation "com.github.tommyettinger:kryo-gand:0.3.7.3"
 ```
 
 kryo-simple-graphs:
@@ -106,7 +110,7 @@ kryo-libgdx:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-libgdx</artifactId>
-  <version>1.14.2.2</version>
+  <version>1.14.2.3</version>
 </dependency>
 ```
 
@@ -116,7 +120,7 @@ kryo-regexodus:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-regexodus</artifactId>
-  <version>0.1.21.2</version>
+  <version>0.1.22.3</version>
 </dependency>
 ```
 
@@ -126,7 +130,7 @@ kryo-digital:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-digital</artifactId>
-  <version>0.10.2.2</version>
+  <version>0.10.3.3</version>
 </dependency>
 ```
 
@@ -136,7 +140,7 @@ kryo-jdkgdxds:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-jdkgdxds</artifactId>
-  <version>2.1.5.2</version>
+  <version>2.1.9.3</version>
 </dependency>
 ```
 
@@ -146,7 +150,7 @@ kryo-juniper:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-juniper</artifactId>
-  <version>0.10.5.2</version>
+  <version>0.11.0.3</version>
 </dependency>
 ```
 
@@ -156,7 +160,7 @@ kryo-cringe:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-cringe</artifactId>
-  <version>0.3.1.2</version>
+  <version>0.3.2.3</version>
 </dependency>
 ```
 
@@ -166,7 +170,7 @@ kryo-gdcrux:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-gdcrux</artifactId>
-  <version>0.1.2.2</version>
+  <version>0.1.2.3</version>
 </dependency>
 ```
 
@@ -176,7 +180,7 @@ kryo-gand:
 <dependency>
   <groupId>com.github.tommyettinger</groupId>
   <artifactId>kryo-gand</artifactId>
-  <version>0.3.7.2</version>
+  <version>0.3.7.3</version>
 </dependency>
 ```
 
